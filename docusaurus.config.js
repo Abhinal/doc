@@ -7,7 +7,7 @@ const config = {
   tagline: "Documentation for eDemand",
   favicon: "img/favicon.ico",
   url: 'https://wrteam-in.github.io',
-  baseUrl: '/eDemand-Doc',
+  baseUrl: '/',
   onBrokenLinks: "warn",
   onBrokenMarkdownLinks: "warn",
   organizationName: 'WRTeam-in', // Usually your GitHub org/user name.
